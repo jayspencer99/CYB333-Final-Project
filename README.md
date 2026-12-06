@@ -8,7 +8,7 @@ After analyzing a password, the program assigns a security rating of Weak, Mediu
 
 This project demonstrates how Python programming can automate a basic cybersecurity task and promote better password security practices.
 
-Project Objectives
+Project Objectives-
 The main objectives of this project are:
 
 Automate the evaluation of password strength.
@@ -18,40 +18,41 @@ Evaluate the use of different character types.
 Provide instant feedback and recommendations.
 Demonstrate the practical application of Python in cybersecurity automation.
 Encourage users to create longer and more secure passwords.
-Features
-1. Password Length Evaluation
+
+Features-
+1. Password Length Evaluation:
 Checks whether a password meets recommended length thresholds.
 
-2. Character Variety Analysis
+2. Character Variety Analysis:
 Checks whether passwords contain:
 
 Uppercase letters (A-Z)
 Lowercase letters (a-z)
 Numbers (0-9)
 Special characters (!, @, #, $, etc.)
-3. Common Password Detection
+3. Common Password Detection:
 Identifies passwords included in a predefined list of commonly used passwords.
 
-4. Repeated Character Detection
+4. Repeated Character Detection:
 Identifies repeated characters, such as "aaa" or "111".
 
-5. Predictable Pattern Detection
+5. Predictable Pattern Detection:
 Identifies predictable sequences such as:
 
 1234
 abcd
 qwerty
 password
-6. Password Strength Rating
+6. Password Strength Rating-
 Assigns one of three ratings:
 
 Weak
 Medium
 Strong
-7. Security Recommendations
+7. Security Recommendations:
 Provides suggestions for improving passwords based on identified weaknesses.
 
-Prerequisites
+Prerequisites-
 Before running this project, make sure you have:
 
 Python 3.8 or newer installed.
@@ -59,7 +60,7 @@ A code editor such as Visual Studio Code, PyCharm, or IDLE.
 Access to a terminal or command prompt.
 Git and a GitHub account if you want to upload the project.
 
-Installation Instructions
+Installation Instructions-
 Step 1: Clone the Repository
 Open your terminal and enter:
 
@@ -88,7 +89,7 @@ Strength rating
 Identified weaknesses
 Recommendations for improvement
 
-Dependencies
+Dependencies-
 This project uses Python standard library modules:
 
 re: Performs regular expression pattern matching.
@@ -96,7 +97,7 @@ string: Provides punctuation characters for special-character detection.
 getpass: Allows password input without displaying the password in the terminal.
 No third-party Python packages are required.
 
-Project Limitations
+Project Limitations-
 The common-password list is limited to predefined examples.
 The scoring system is a simplified educational model.
 The program does not check passwords against external breach databases.
@@ -109,8 +110,8 @@ Passwords are not intentionally saved to files or transmitted over a network.
 
 Users should avoid entering real account passwords into experimental or untrusted password-checking applications.
 
-Author
+Author-
 Jay Spencer National University Cybersecurity Project
 
-License
+License-
 This project is intended for educational purposes and cybersecurity awareness.
