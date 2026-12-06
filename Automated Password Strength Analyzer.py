@@ -1,4 +1,4 @@
-
+#AUTOMATED PASSWORD STRENGTH ANALYZER
 import re
 import string
 import getpass
